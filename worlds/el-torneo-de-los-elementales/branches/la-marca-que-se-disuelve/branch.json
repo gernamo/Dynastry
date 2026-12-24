@@ -1,0 +1,299 @@
+{
+  "name": "La marca que se disuelve",
+  "tags": [],
+  "status": "developing",
+  "chapter": {
+    "acts": [
+      {
+        "key": "planteamiento",
+        "end_s": 5,
+        "label": "Planteamiento",
+        "shots": [
+          {
+            "id": "s01",
+            "act": "planteamiento",
+            "angle": "high",
+            "place": "Arena Vítrea",
+            "sound": "Siseo leve del veneno sobre el cristal.",
+            "action": "Mela, agachada en primer término a la izquierda, roza con la yema del índice una grieta verde en forma de T de bordes carcomidos; Ocean, de pie al fondo a la derecha, la observa.",
+            "camera": "slow push-in",
+            "caption": "Mela y Ocean examinan una marca verde en el ring que ella reconoce.",
+            "start_s": 0,
+            "dialogue": [
+              {
+                "line": "Esto no es una grieta normal, Ocean.",
+                "speaker": "MELA"
+              }
+            ],
+            "shot_size": "medium",
+            "voiceover": "",
+            "characters": [
+              "MELA",
+              "OCEAN"
+            ],
+            "duration_s": 5,
+            "image_prompt": "High-angle medium shot of MELA crouched in the left foreground, her index fingertip touching a glowing green T-shaped crack in a glossy glass arena floor. The T's edges are pitted and eaten away, small green droplets beside it, while the surrounding glass stays smooth and intact. OCEAN stands upright in the background at right, holding a trident, looking down at her. Cold blue light from above, green glow rising from the crack.",
+            "video_prompt": "MELA's fingertip slides lightly over the green T-shaped crack as thin green wisps rise from the pitted edges; OCEAN stands still in the background; slow push-in; faint hissing of venom on glass.",
+            "image_path": "images/s01.jpg"
+          }
+        ],
+        "start_s": 0
+      },
+      {
+        "key": "nudo",
+        "end_s": 15,
+        "label": "Nudo",
+        "shots": [
+          {
+            "id": "s02",
+            "act": "nudo",
+            "angle": "eye_level",
+            "place": "Arena Vítrea",
+            "sound": "Siseo leve del veneno sobre el cristal.",
+            "action": "Mela, de perfil en el lado izquierdo del cuadro, sostiene el índice manchado de verde a pocos centímetros de su ojo, con la cicatriz de la ceja visible.",
+            "camera": "slow push-in",
+            "caption": "El veneno verde de Toxira deja una marca en forma de T.",
+            "start_s": 5,
+            "dialogue": [
+              {
+                "line": "Se come el cristal. No lo rompe: lo disuelve.",
+                "speaker": "MELA"
+              }
+            ],
+            "shot_size": "close_up",
+            "voiceover": "",
+            "characters": [
+              "MELA"
+            ],
+            "duration_s": 5,
+            "image_prompt": "Close-up profile of MELA on the left of the vertical frame, her index finger stained bright green held a few centimeters from her eye, scar through her eyebrow clearly visible, gaze fixed on the fingertip, cold blue arena light on her face, blurred glass floor and dark stands behind her on the right.",
+            "video_prompt": "MELA keeps her gaze on the green fingertip, rubs it slightly against her thumb and speaks her line in a low voice; slow push-in toward her face; faint hiss of venom.",
+            "image_path": "images/s02.jpg"
+          },
+          {
+            "id": "s03",
+            "act": "nudo",
+            "angle": "low",
+            "place": "Arena Vítrea",
+            "sound": "Golpe seco del tridente contra el cristal y salpicadura de agua.",
+            "action": "Ocean, de pie en el centro del cuadro, clava la punta de su tridente en el cristal y un chorro de agua salta de la base a su lado.",
+            "camera": "static",
+            "caption": "Ocean controla el agua y quiere comprobar qué le pasa al suelo.",
+            "start_s": 10,
+            "dialogue": [],
+            "shot_size": "full",
+            "voiceover": "",
+            "characters": [
+              "OCEAN"
+            ],
+            "duration_s": 5,
+            "image_prompt": "Low-angle full shot of OCEAN standing in the center of the vertical frame, both hands gripping a trident whose tip is pressed against the glass floor, a jet of water rising beside the base on the right, glossy glass reflections at his feet, cool blue light from above, dim arena wall behind.",
+            "video_prompt": "OCEAN drives the trident tip onto the glass and a jet of water bursts upward beside him, splashing droplets; camera static, low angle; sharp tap and splash sound.",
+            "image_path": "images/s03.jpg"
+          }
+        ],
+        "start_s": 5
+      },
+      {
+        "key": "desenlace",
+        "end_s": 20,
+        "label": "Desenlace",
+        "shots": [
+          {
+            "id": "s04",
+            "act": "desenlace",
+            "angle": "low",
+            "place": "Arena Vítrea",
+            "sound": "Siseo leve del veneno, eco hueco en la arena.",
+            "action": "Mela, arrodillada en primer término sobre el cristal liso, levanta el índice manchado de verde a la altura del hombro y mira hacia Toxira, que la observa desde el palco lejano.",
+            "camera": "slow push-in",
+            "caption": "Toxira es quien dirige el combate y ha borrado la marca del ring.",
+            "start_s": 15,
+            "dialogue": [
+              {
+                "line": "Quiere que nadie vea esa letra, Ocean.",
+                "speaker": "MELA"
+              }
+            ],
+            "shot_size": "wide",
+            "voiceover": "",
+            "characters": [
+              "MELA",
+              "TOXIRA",
+              "OCEAN"
+            ],
+            "duration_s": 5,
+            "image_prompt": "Low-angle wide shot of MELA kneeling in the lower left foreground on flawless smooth glass, raised index finger stained green at shoulder height, her face turned up toward the background. At the top right, a distant box where TOXIRA stands upright, one arm extended pointing down at the floor, green glow behind her. OCEAN stands small at mid-right, trident lowered. Cold blue light, green reflections on the glass.",
+            "video_prompt": "MELA holds her raised green-stained finger and speaks her line while staring at the box; TOXIRA in the distance keeps her arm pointed at the floor; slow push-in; faint hiss of venom.",
+            "image_path": "images/s04.jpg"
+          }
+        ],
+        "start_s": 15
+      }
+    ],
+    "logline": "MELA examina con el dedo la grieta verde en forma de T que TOXIRA dejó junto a OCEAN, y descubre que el veneno borra el cristal.",
+    "language": "es",
+    "structure": "three_act",
+    "duration_s": 20,
+    "exit_question": "¿Por qué TOXIRA quiere que la marca desaparezca del ring?",
+    "entry_question": "¿Qué le hace al cristal el veneno verde que MELA toca con el dedo?",
+    "schema_version": "3.0"
+  },
+  "world_id": "w_a7e6r0",
+  "branch_id": "b_2u57tt",
+  "created_at": "2026-12-24T16:23:11.859Z",
+  "created_by": "@gonzalo",
+  "new_places": [],
+  "branch_slug": "la-marca-que-se-disuelve",
+  "description": "Terminada la primera ronda, MELA toca la grieta verde que TOXIRA grabó junto a OCEAN. El veneno disuelve el cristal y la T desaparece, pero MELA ya mira hacia el palco de TOXIRA.",
+  "parent_slug": "el-torneo-de-los-elementales",
+  "is_canonical": false,
+  "parent_branch": "canon",
+  "new_characters": [],
+  "schema_version": "3.0",
+  "divergence_event": {
+    "description": "MELA examina con el dedo la grieta verde en forma de T que TOXIRA dejó junto a OCEAN, y descubre que el veneno borra el cristal.",
+    "timeline_ref": "¿Qué le hace al cristal el veneno verde que MELA toca con el dedo?"
+  },
+  "timeline_position": {
+    "end": {
+      "order": 2,
+      "marker": "20s"
+    },
+    "start": {
+      "order": 1,
+      "marker": "0s"
+    },
+    "diverges_from": "El torneo de los elementales",
+    "divergence_question": "¿Por qué TOXIRA quiere que la marca desaparezca del ring?"
+  },
+  "inherited_from_canon": {
+    "tone": "épico, misterioso, provocador",
+    "places_used": [
+      "Arena Vítrea"
+    ],
+    "characters_used": [
+      "MELA",
+      "OCEAN",
+      "TOXIRA"
+    ],
+    "visual_treatment": "anime"
+  },
+  "images": [
+    {
+      "role": "s01",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "Mela y Ocean examinan una marca verde en el ring que ella reconoce.",
+      "image_path": "images/s01.jpg",
+      "scene_text": "Mela, agachada en primer término a la izquierda, roza con la yema del índice una grieta verde en forma de T de bordes carcomidos; Ocean, de pie al fondo a la derecha, la observa.\nMELA: Esto no es una grieta normal, Ocean.\n(Siseo leve del veneno sobre el cristal.)",
+      "beat": "planteamiento",
+      "shot": {
+        "act": "planteamiento",
+        "angle": "high",
+        "place": "Arena Vítrea",
+        "sound": "Siseo leve del veneno sobre el cristal.",
+        "camera": "slow push-in",
+        "start_s": 0,
+        "dialogue": [
+          {
+            "line": "Esto no es una grieta normal, Ocean.",
+            "speaker": "MELA"
+          }
+        ],
+        "shot_size": "medium",
+        "voiceover": "",
+        "characters": [
+          "MELA",
+          "OCEAN"
+        ],
+        "duration_s": 5,
+        "video_prompt": "MELA's fingertip slides lightly over the green T-shaped crack as thin green wisps rise from the pitted edges; OCEAN stands still in the background; slow push-in; faint hissing of venom on glass."
+      }
+    },
+    {
+      "role": "s02",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "El veneno verde de Toxira deja una marca en forma de T.",
+      "image_path": "images/s02.jpg",
+      "scene_text": "Mela, de perfil en el lado izquierdo del cuadro, sostiene el índice manchado de verde a pocos centímetros de su ojo, con la cicatriz de la ceja visible.\nMELA: Se come el cristal. No lo rompe: lo disuelve.\n(Siseo leve del veneno sobre el cristal.)",
+      "beat": "nudo",
+      "shot": {
+        "act": "nudo",
+        "angle": "eye_level",
+        "place": "Arena Vítrea",
+        "sound": "Siseo leve del veneno sobre el cristal.",
+        "camera": "slow push-in",
+        "start_s": 5,
+        "dialogue": [
+          {
+            "line": "Se come el cristal. No lo rompe: lo disuelve.",
+            "speaker": "MELA"
+          }
+        ],
+        "shot_size": "close_up",
+        "voiceover": "",
+        "characters": [
+          "MELA"
+        ],
+        "duration_s": 5,
+        "video_prompt": "MELA keeps her gaze on the green fingertip, rubs it slightly against her thumb and speaks her line in a low voice; slow push-in toward her face; faint hiss of venom."
+      }
+    },
+    {
+      "role": "s03",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "Ocean controla el agua y quiere comprobar qué le pasa al suelo.",
+      "image_path": "images/s03.jpg",
+      "scene_text": "Ocean, de pie en el centro del cuadro, clava la punta de su tridente en el cristal y un chorro de agua salta de la base a su lado.\n(Golpe seco del tridente contra el cristal y salpicadura de agua.)",
+      "beat": "nudo",
+      "shot": {
+        "act": "nudo",
+        "angle": "low",
+        "place": "Arena Vítrea",
+        "sound": "Golpe seco del tridente contra el cristal y salpicadura de agua.",
+        "camera": "static",
+        "start_s": 10,
+        "dialogue": [],
+        "shot_size": "full",
+        "voiceover": "",
+        "characters": [
+          "OCEAN"
+        ],
+        "duration_s": 5,
+        "video_prompt": "OCEAN drives the trident tip onto the glass and a jet of water bursts upward beside him, splashing droplets; camera static, low angle; sharp tap and splash sound."
+      }
+    },
+    {
+      "role": "s04",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "Toxira es quien dirige el combate y ha borrado la marca del ring.",
+      "image_path": "images/s04.jpg",
+      "scene_text": "Mela, arrodillada en primer término sobre el cristal liso, levanta el índice manchado de verde a la altura del hombro y mira hacia Toxira, que la observa desde el palco lejano.\nMELA: Quiere que nadie vea esa letra, Ocean.\n(Siseo leve del veneno, eco hueco en la arena.)",
+      "beat": "desenlace",
+      "shot": {
+        "act": "desenlace",
+        "angle": "low",
+        "place": "Arena Vítrea",
+        "sound": "Siseo leve del veneno, eco hueco en la arena.",
+        "camera": "slow push-in",
+        "start_s": 15,
+        "dialogue": [
+          {
+            "line": "Quiere que nadie vea esa letra, Ocean.",
+            "speaker": "MELA"
+          }
+        ],
+        "shot_size": "wide",
+        "voiceover": "",
+        "characters": [
+          "MELA",
+          "TOXIRA",
+          "OCEAN"
+        ],
+        "duration_s": 5,
+        "video_prompt": "MELA holds her raised green-stained finger and speaks her line while staring at the box; TOXIRA in the distance keeps her arm pointed at the floor; slow push-in; faint hiss of venom."
+      }
+    }
+  ],
+  "cover_image": "worlds/el-torneo-de-los-elementales/branches/la-marca-que-se-disuelve/images/s01.jpg"
+}
