@@ -1,0 +1,288 @@
+{
+  "name": "Bajo la comida",
+  "tags": [
+    "venganza",
+    "esclavitud",
+    "fantasía",
+    "militar",
+    "gouache"
+  ],
+  "status": "developing",
+  "chapter": {
+    "acts": [
+      {
+        "key": "planteamiento",
+        "end_s": 5,
+        "label": "Planteamiento",
+        "shots": [
+          {
+            "id": "s01",
+            "act": "planteamiento",
+            "angle": "eye_level",
+            "place": "Galería norte de la mina",
+            "sound": "Pasos alejándose sobre la piedra.",
+            "action": "DRYFUS, sentado en cuclillas y con la cadena en el tobillo, mira fijamente el cuenco intacto de comida podrida en el suelo, delante de él; la luz naranja de una antorcha se aleja al fondo.",
+            "camera": "slow push-in",
+            "caption": "Es de noche en la galería norte y Dryfus ha rechazado la cena.",
+            "start_s": 0,
+            "dialogue": [],
+            "shot_size": "medium",
+            "voiceover": "",
+            "characters": [
+              "DRYFUS"
+            ],
+            "duration_s": 5,
+            "image_prompt": "DRYFUS, weathered man with short dark hair, claw scar across his eye, bare dusty torso, ragged brown trousers, iron ankle shackle, crouches in the center of the frame staring down at a clay bowl of rotten food on the packed earth. Tally marks on the ochre wall behind him. Faint orange torchlight at the far right edge, the rest in deep shadow.",
+            "video_prompt": "Camera pushes slowly toward Dryfus as the orange torchlight at the edge of the frame dims and recedes. His eyes stay on the bowl. Faint footsteps fade.",
+            "image_path": "images/s01.jpg"
+          }
+        ],
+        "start_s": 0
+      },
+      {
+        "key": "nudo",
+        "end_s": 15,
+        "label": "Nudo",
+        "shots": [
+          {
+            "id": "s02",
+            "act": "nudo",
+            "angle": "high",
+            "place": "Galería norte de la mina",
+            "sound": "Chapoteo húmedo de la comida.",
+            "action": "La mano callosa de Dryfus, hundida hasta la muñeca en la comida podrida del cuenco, saca un trapo sucio entreabierto que deja ver el borde de una llave de hierro.",
+            "camera": "slow push-in",
+            "caption": "Dryfus lleva días rechazando la comida que el Carcelero le deja en la celda.",
+            "start_s": 5,
+            "dialogue": [],
+            "shot_size": "close_up",
+            "voiceover": "",
+            "characters": [
+              "DRYFUS"
+            ],
+            "duration_s": 4,
+            "image_prompt": "High-angle close-up of DRYFUS's calloused hand sunk to the wrist in a cracked clay bowl of rotten food at the centre of the lower frame, a dirty cloth pulled partly open between his fingers showing the edge of a small iron key, dim orange torchlight from the upper right, stone floor and an ankle chain in dark blur around.",
+            "video_prompt": "DRYFUS's fingers slowly pull the cloth up out of the slop, the fold loosens and the iron key edge glints; slow push-in; wet squelching of the food.",
+            "image_path": "images/s02.jpg"
+          },
+          {
+            "id": "s03",
+            "act": "nudo",
+            "angle": "low",
+            "place": "Explanada de la mina",
+            "sound": "Crujido de la madera de la torre.",
+            "action": "Abajo en primer término, Dryfus sostiene en la palma una llave de hierro con el trapo abierto; arriba a la derecha, el Carcelero gira la cabeza hacia él desde la torre.",
+            "camera": "static",
+            "caption": "El Carcelero vigila la mina desde la torre; si ve la llave, Dryfus pierde su única opción.",
+            "start_s": 9,
+            "dialogue": [
+              {
+                "line": "Una llave. ¿Quién la dejó aquí?",
+                "speaker": "DRYFUS"
+              }
+            ],
+            "shot_size": "wide",
+            "voiceover": "",
+            "characters": [
+              "DRYFUS",
+              "CARCELERO"
+            ],
+            "duration_s": 6,
+            "image_prompt": "Low-angle wide shot, DRYFUS crouched in the lower left foreground holding an open cloth in his palm with a small iron key, head bowed, chained ankle visible; a wooden watchtower in the upper right with the dark silhouette of the CARCELERO turning his head toward Dryfus, faint orange torchlight, deep night sky.",
+            "video_prompt": "DRYFUS holds the key still and murmurs his line; in the upper right the CARCELERO's head turns slowly toward the lower left; camera static; wooden tower creaks.",
+            "image_path": "images/s03.jpg"
+          }
+        ],
+        "start_s": 5
+      },
+      {
+        "key": "desenlace",
+        "end_s": 20,
+        "label": "Desenlace",
+        "shots": [
+          {
+            "id": "s04",
+            "act": "desenlace",
+            "angle": "low",
+            "place": "Explanada de la mina",
+            "sound": "Siseo de la antorcha al apagarse. Crujido lento de la madera de la torre.",
+            "action": "El Carcelero, en lo alto de la torre a la derecha del encuadre, sostiene con el puño la antorcha apagada y su cabeza queda vuelta hacia la galería norte, inmóvil.",
+            "camera": "slow push-in",
+            "caption": "El Carcelero vigila a los esclavos desde la torre; Dryfus esconde una llave.",
+            "start_s": 15,
+            "dialogue": [],
+            "shot_size": "medium",
+            "voiceover": "",
+            "characters": [
+              "CARCELERO"
+            ],
+            "duration_s": 5,
+            "image_prompt": "Low-angle medium shot of CARCELERO on a wooden watchtower platform, frame right, his dark silhouette gripping an extinguished torch in his fist, thin smoke rising from its tip, head turned toward the left lower distance where the mine gallery opens. Cold blue dusk sky behind him, faint orange glow far below in the left third.",
+            "video_prompt": "Thin smoke curls up from the extinguished torch in CARCELERO's fist while his silhouette stays motionless, head turned toward the gallery; slow push-in from below; torch hiss fades and tower wood creaks.",
+            "image_path": "images/s04.jpg"
+          }
+        ],
+        "start_s": 15
+      }
+    ],
+    "logline": "Dryfus, esclavo encadenado, saca de noche una llave de hierro escondida en su cuenco podrido mientras el Carcelero lo vigila desde la torre.",
+    "language": "es",
+    "structure": "three_act",
+    "duration_s": 20,
+    "exit_question": "¿Ha visto el Carcelero la llave, o solo vigila la galería?",
+    "entry_question": "¿Por qué Dryfus mira fijamente el cuenco que rechazó?",
+    "schema_version": "3.0"
+  },
+  "world_id": "w_mvd5d5",
+  "branch_id": "b_ear3m8",
+  "created_at": "2026-12-24T18:20:58.854Z",
+  "created_by": "@kaladin",
+  "new_places": [],
+  "branch_slug": "bajo-la-comida",
+  "description": "De noche, Dryfus encuentra una llave de hierro oculta bajo la comida podrida. En la torre, el Carcelero apaga su antorcha y se queda mirando la galería.",
+  "parent_slug": "las-tres-cabezas-de-hydra",
+  "is_canonical": false,
+  "parent_branch": "b_yu27q2",
+  "new_characters": [
+    {
+      "role": "support",
+      "label": "CARCELERO",
+      "visual_description": "Stocky man, 40-50, short black beard, leather jerkin over a dirty tan shirt, iron keyring at his belt, holds a torch",
+      "reference_image_path": "images/characters/carcelero.jpg",
+      "reference_kind": "sheet"
+    }
+  ],
+  "schema_version": "3.0",
+  "divergence_event": {
+    "description": "Dryfus, esclavo encadenado, saca de noche una llave de hierro escondida en su cuenco podrido mientras el Carcelero lo vigila desde la torre.",
+    "timeline_ref": "¿Por qué Dryfus mira fijamente el cuenco que rechazó?"
+  },
+  "timeline_position": {
+    "end": {
+      "order": 2,
+      "marker": "20s"
+    },
+    "start": {
+      "order": 1,
+      "marker": "0s"
+    },
+    "continues_from": "La comida intacta",
+    "divergence_question": "¿Ha visto el Carcelero la llave, o solo vigila la galería?"
+  },
+  "inherited_from_canon": {
+    "tone": "oscuro, frío, metódico",
+    "places_used": [
+      "Galería norte de la mina",
+      "Explanada de la mina"
+    ],
+    "characters_used": [
+      "DRYFUS"
+    ],
+    "visual_treatment": "gouache"
+  },
+  "images": [
+    {
+      "role": "s01",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "Es de noche en la galería norte y Dryfus ha rechazado la cena.",
+      "image_path": "images/s01.jpg",
+      "scene_text": "DRYFUS, sentado en cuclillas y con la cadena en el tobillo, mira fijamente el cuenco intacto de comida podrida en el suelo, delante de él; la luz naranja de una antorcha se aleja al fondo.\n(Pasos alejándose sobre la piedra.)",
+      "beat": "planteamiento",
+      "shot": {
+        "act": "planteamiento",
+        "angle": "eye_level",
+        "place": "Galería norte de la mina",
+        "sound": "Pasos alejándose sobre la piedra.",
+        "camera": "slow push-in",
+        "start_s": 0,
+        "dialogue": [],
+        "shot_size": "medium",
+        "voiceover": "",
+        "characters": [
+          "DRYFUS"
+        ],
+        "duration_s": 5,
+        "video_prompt": "Camera pushes slowly toward Dryfus as the orange torchlight at the edge of the frame dims and recedes. His eyes stay on the bowl. Faint footsteps fade."
+      }
+    },
+    {
+      "role": "s02",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "Dryfus lleva días rechazando la comida que el Carcelero le deja en la celda.",
+      "image_path": "images/s02.jpg",
+      "scene_text": "La mano callosa de Dryfus, hundida hasta la muñeca en la comida podrida del cuenco, saca un trapo sucio entreabierto que deja ver el borde de una llave de hierro.\n(Chapoteo húmedo de la comida.)",
+      "beat": "nudo",
+      "shot": {
+        "act": "nudo",
+        "angle": "high",
+        "place": "Galería norte de la mina",
+        "sound": "Chapoteo húmedo de la comida.",
+        "camera": "slow push-in",
+        "start_s": 5,
+        "dialogue": [],
+        "shot_size": "close_up",
+        "voiceover": "",
+        "characters": [
+          "DRYFUS"
+        ],
+        "duration_s": 4,
+        "video_prompt": "DRYFUS's fingers slowly pull the cloth up out of the slop, the fold loosens and the iron key edge glints; slow push-in; wet squelching of the food."
+      }
+    },
+    {
+      "role": "s03",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "El Carcelero vigila la mina desde la torre; si ve la llave, Dryfus pierde su única opción.",
+      "image_path": "images/s03.jpg",
+      "scene_text": "Abajo en primer término, Dryfus sostiene en la palma una llave de hierro con el trapo abierto; arriba a la derecha, el Carcelero gira la cabeza hacia él desde la torre.\nDRYFUS: Una llave. ¿Quién la dejó aquí?\n(Crujido de la madera de la torre.)",
+      "beat": "nudo",
+      "shot": {
+        "act": "nudo",
+        "angle": "low",
+        "place": "Explanada de la mina",
+        "sound": "Crujido de la madera de la torre.",
+        "camera": "static",
+        "start_s": 9,
+        "dialogue": [
+          {
+            "line": "Una llave. ¿Quién la dejó aquí?",
+            "speaker": "DRYFUS"
+          }
+        ],
+        "shot_size": "wide",
+        "voiceover": "",
+        "characters": [
+          "DRYFUS",
+          "CARCELERO"
+        ],
+        "duration_s": 6,
+        "video_prompt": "DRYFUS holds the key still and murmurs his line; in the upper right the CARCELERO's head turns slowly toward the lower left; camera static; wooden tower creaks."
+      }
+    },
+    {
+      "role": "s04",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "El Carcelero vigila a los esclavos desde la torre; Dryfus esconde una llave.",
+      "image_path": "images/s04.jpg",
+      "scene_text": "El Carcelero, en lo alto de la torre a la derecha del encuadre, sostiene con el puño la antorcha apagada y su cabeza queda vuelta hacia la galería norte, inmóvil.\n(Siseo de la antorcha al apagarse. Crujido lento de la madera de la torre.)",
+      "beat": "desenlace",
+      "shot": {
+        "act": "desenlace",
+        "angle": "low",
+        "place": "Explanada de la mina",
+        "sound": "Siseo de la antorcha al apagarse. Crujido lento de la madera de la torre.",
+        "camera": "slow push-in",
+        "start_s": 15,
+        "dialogue": [],
+        "shot_size": "medium",
+        "voiceover": "",
+        "characters": [
+          "CARCELERO"
+        ],
+        "duration_s": 5,
+        "video_prompt": "Thin smoke curls up from the extinguished torch in CARCELERO's fist while his silhouette stays motionless, head turned toward the gallery; slow push-in from below; torch hiss fades and tower wood creaks."
+      }
+    }
+  ],
+  "cover_image": "worlds/las-tres-cabezas-de-hydra/branches/bajo-la-comida/images/s01.jpg"
+}
