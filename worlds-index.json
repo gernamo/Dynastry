@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-11-24T09:48:57.192913+00:00",
-  "total_worlds": 54,
+  "generated_at": "2026-12-24T14:51:53.194322+00:00",
+  "total_worlds": 55,
   "total_branches": 64,
   "worlds": [
     {
@@ -5930,6 +5930,244 @@
           "image_path": "worlds/la-esfera-quieta/images/scene_4.png"
         }
       ]
+    },
+    {
+      "world_id": "w_mvd5d5",
+      "slug": "las-tres-cabezas-de-hydra",
+      "name": "Las tres cabezas de Hydra",
+      "description": "En Zaladon, donde no llega la ley del reino, un antiguo soldado convertido en esclavo cuenta los días hasta cobrarse su venganza. El hombre al que debe vigilar es el comandante que lo vendió.",
+      "tags": [
+        "venganza",
+        "esclavitud",
+        "fantasía",
+        "militar",
+        "gouache"
+      ],
+      "cover_image": "worlds/las-tres-cabezas-de-hydra/images/hero.jpg",
+      "created_by": "@kaladin",
+      "created_at": "2026-12-24T14:49:58.531Z",
+      "status": "developing",
+      "branches": [],
+      "characters": [
+        {
+          "role": "protagonist",
+          "label": "DRYFUS",
+          "arc_summary": "Soldado traicionado que cuenta los días hasta cobrarse su venganza con método y sin prisa.",
+          "visual_description": "Weathered man, 35-45, lean muscular build, short dark hair, claw scar across his eye, three-headed serpent emblem tattooed on his forearm, bare dusty torso, ragged brown trousers, iron ankle shackle, scarred calloused hands",
+          "reference_image_path": "images/characters/dryfus.jpg",
+          "reference_kind": "sheet"
+        },
+        {
+          "role": "antagonist",
+          "label": "HYLARION",
+          "arc_summary": "Antiguo comandante que vendió a su escuadrón y ahora gobierna la mina sin reconocer a su víctima.",
+          "visual_description": "Rigid upright man, 45-55, cold pale eyes, short grey-streaked hair, dark cloak embroidered with three serpent heads fastened by a bronze clasp, leather gloves",
+          "reference_image_path": "images/characters/hylarion.jpg",
+          "reference_kind": "sheet"
+        }
+      ],
+      "places": [
+        {
+          "name": "Galería norte de la mina",
+          "atmosphere": "polvo, calor seco, encierro",
+          "visual_description": "Narrow tunnel of dry ochre earth propped with split timber beams, one oil lamp hanging from a beam, dust in the air, tally marks scratched on the wall"
+        },
+        {
+          "name": "Explanada de la mina",
+          "atmosphere": "sol duro, vigilancia, vacío",
+          "visual_description": "Bare cracked pale plateau at the mine mouth, wooden ore carts, watchtower at the far edge, hard white sun"
+        }
+      ],
+      "story_bible": {
+        "tone": "oscuro, frío, metódico",
+        "setting": "Zaladon, páramo de polvo y calor seco con minas de piedras preciosas para el reino, sin ley ni jueces",
+        "timeline": {
+          "span": "cien días",
+          "type": "relative",
+          "unit": "días",
+          "anchor": "Dryfus talla una raya por día en la pared"
+        },
+        "world_rules": [
+          "En Zaladon no llega la ley del reino: solo manda el comandante de la mina.",
+          "Los esclavos llevan cadena en el tobillo y trabajan las galerías de sol a sol.",
+          "El emblema de las tres cabezas de serpiente identifica al Escuadrón Hydra."
+        ],
+        "visual_treatment": "gouache",
+        "default_structure": "three_act"
+      },
+      "images": [
+        {
+          "role": "hero",
+          "aspect_ratio": "9:16",
+          "narrative_caption": "¿Logrará Dryfus cobrarse su venganza contra Hylarion en las minas de Zaladon antes de que el comandante descubra quién es?",
+          "image_path": "worlds/las-tres-cabezas-de-hydra/images/hero.jpg"
+        },
+        {
+          "role": "s01",
+          "aspect_ratio": "9:16",
+          "narrative_caption": "Dryfus es esclavo de la mina y lleva una cuenta secreta.",
+          "image_path": "worlds/las-tres-cabezas-de-hydra/images/s01.jpg",
+          "scene_text": "Dryfus, encadenado de tobillo, empuja una vagoneta de mineral por la explanada polvorienta, con un clavo de hierro apretado en el puño sangrante y la vista fija en la torre.\n(Cadena arrastrándose sobre la grava.)",
+          "beat": "mundo",
+          "shot": {
+            "act": "mundo",
+            "angle": "low",
+            "place": "Explanada de la mina",
+            "sound": "Cadena arrastrándose sobre la grava.",
+            "camera": "slow push-in",
+            "start_s": 0,
+            "dialogue": [],
+            "shot_size": "wide",
+            "voiceover": "",
+            "characters": [
+              "DRYFUS"
+            ],
+            "duration_s": 5,
+            "video_prompt": "DRYFUS pushes the heavy cart forward, the chain dragging over gravel, his eyes locked on the distant watchtower; dust drifts; slow push-in; chain scraping sound and dry wind."
+          }
+        },
+        {
+          "role": "s02",
+          "aspect_ratio": "9:16",
+          "narrative_caption": "Cada raya es un día de condena; le quedan ocho para cumplir cien.",
+          "image_path": "worlds/las-tres-cabezas-de-hydra/images/s02.jpg",
+          "scene_text": "Dryfus, con la mano callosa y marcada a la derecha del encuadre, apoya la punta de un clavo de hierro contra la pared de tierra cubierta de rayas.\nDRYFUS: Noventa y dos. Faltan ocho.\n(Rascado seco del clavo en la tierra.)",
+          "beat": "protagonista",
+          "shot": {
+            "act": "protagonista",
+            "angle": "eye_level",
+            "place": "Galería norte de la mina",
+            "sound": "Rascado seco del clavo en la tierra.",
+            "camera": "slow push-in",
+            "start_s": 5,
+            "dialogue": [
+              {
+                "line": "Noventa y dos. Faltan ocho.",
+                "speaker": "DRYFUS"
+              }
+            ],
+            "shot_size": "close_up",
+            "voiceover": "",
+            "characters": [
+              "DRYFUS"
+            ],
+            "duration_s": 5,
+            "video_prompt": "DRYFUS drags the nail down the earth in a short stroke, dust crumbling, then says his line in a low voice; slow push-in toward the wall; dry scratching of the nail."
+          }
+        },
+        {
+          "role": "s03",
+          "aspect_ratio": "9:16",
+          "narrative_caption": "Hylarion, comandante que vendió a su escuadrón, dirige ahora la mina de Zaladon.",
+          "image_path": "worlds/las-tres-cabezas-de-hydra/images/s03.jpg",
+          "scene_text": "Hylarion, rígido y de pie en primer término con la capa de las tres cabezas de serpiente, mira al frente mientras Dryfus, de rodillas al fondo a la izquierda, baja la vista.\nHYLARION: Más rápido con esas vagonetas. El reino no espera.\n(Viento seco silbando entre los carros.)",
+          "beat": "conflicto",
+          "shot": {
+            "act": "conflicto",
+            "angle": "low",
+            "place": "Explanada de la mina",
+            "sound": "Viento seco silbando entre los carros.",
+            "camera": "slow push-in",
+            "start_s": 10,
+            "dialogue": [
+              {
+                "line": "Más rápido con esas vagonetas. El reino no espera.",
+                "speaker": "HYLARION"
+              }
+            ],
+            "shot_size": "medium",
+            "voiceover": "",
+            "characters": [
+              "HYLARION",
+              "DRYFUS"
+            ],
+            "duration_s": 5,
+            "video_prompt": "Hylarion stands motionless and speaks, his cloak stirring in the wind, while Dryfus keeps his head down in the distance. Slow push-in. Dry wind."
+          }
+        },
+        {
+          "role": "s04",
+          "aspect_ratio": "9:16",
+          "narrative_caption": "Hylarion le entregó el broche de su propia capa sin reconocerlo; Dryfus debe decidir qué hacer.",
+          "image_path": "worlds/las-tres-cabezas-de-hydra/images/s04.jpg",
+          "scene_text": "Dryfus, en cuclillas, cierra a medias los dedos sobre un broche de bronce con tres cabezas de serpiente y un trozo de capa roja, y mira hacia la torre.\nDRYFUS: Tres cabezas. Hylarion solo cuidó de una.\n(Viento seco y el roce del bronce contra la palma.)",
+          "beat": "pregunta",
+          "shot": {
+            "act": "pregunta",
+            "angle": "high",
+            "place": "Explanada de la mina",
+            "sound": "Viento seco y el roce del bronce contra la palma.",
+            "camera": "slow push-in",
+            "start_s": 15,
+            "dialogue": [
+              {
+                "line": "Tres cabezas. Hylarion solo cuidó de una.",
+                "speaker": "DRYFUS"
+              }
+            ],
+            "shot_size": "close_up",
+            "voiceover": "",
+            "characters": [
+              "DRYFUS"
+            ],
+            "duration_s": 5,
+            "video_prompt": "DRYFUS slowly curls his fingers over the brooch, holding the red cloth, his eyes fixed on the distant watchtower while he murmurs his line; slow push-in; dry wind and faint bronze scraping."
+          }
+        }
+      ],
+      "cover": {
+        "logline": "Dryfus, esclavo en las minas de Zaladon y antiguo soldado del Escuadrón Hydra, prepara la venganza contra el comandante Hylarion, que vigila la mina y lo traicionó.",
+        "synopsis": "Zaladon es un páramo lejano donde no llega la ley del reino: calor seco, polvo y minas de piedras preciosas que trabajan esclavos encadenados. Dryfus, antiguo soldado del Escuadrón Hydra, lleva una cicatriz de zarpa que le cruza el ojo y el emblema de las tres cabezas de serpiente grabado en el antebrazo. Fue vendido por su comandante, Hylarion, que ahora dirige la mina con la misma capa de tres cabezas. Dryfus talla cada día una raya en la pared de la galería norte con un clavo de hierro: cuando lleguen a cien, ejecutará su plan. Nadie en Zaladon sabe quién fue, y Hylarion no lo reconoce con el rostro marcado. La regla del mundo: en la mina no hay jueces, solo el comandante, y lo que no se hace en secreto se castiga. En juego está la vida de Dryfus y la verdad sobre la traición. La serie pregunta si una venganza calculada día a día deja algo de quien la cumple.",
+        "branch_seeds": [
+          {
+            "title": "La raya número cien",
+            "what_if": "¿Y si Dryfus llegara a la raya cien y encontrara la galería norte cerrada con una reja nueva?"
+          },
+          {
+            "title": "El carcelero reconoce la cicatriz",
+            "what_if": "¿Y si un guardia viera el emblema grabado en el antebrazo de Dryfus y se lo contara a Hylarion?"
+          },
+          {
+            "title": "El escuadrón que sobrevivió",
+            "what_if": "¿Y si otro esclavo de la mina mostrara el mismo emblema de tres cabezas en el hombro?"
+          }
+        ],
+        "central_question": "¿Logrará Dryfus cobrarse su venganza contra Hylarion en las minas de Zaladon antes de que el comandante descubra quién es?"
+      },
+      "chapter_meta": {
+        "schema_version": "3.0",
+        "structure": "premise",
+        "duration_s": 20,
+        "logline": "Dryfus, esclavo en las minas de Zaladon y antiguo soldado del Escuadrón Hydra, prepara la venganza contra el comandante Hylarion, que vigila la mina y lo traicionó.",
+        "entry_question": "¿Por qué un esclavo cuenta con un clavo de hierro las marcas que talla en la pared de la galería?",
+        "exit_question": "¿Qué hará Dryfus con el broche de la capa que le entrega Hylarion sin reconocerlo?",
+        "acts": [
+          {
+            "key": "mundo",
+            "label": "Mundo",
+            "start_s": 0,
+            "end_s": 5
+          },
+          {
+            "key": "protagonista",
+            "label": "Protagonista",
+            "start_s": 5,
+            "end_s": 10
+          },
+          {
+            "key": "conflicto",
+            "label": "Conflicto",
+            "start_s": 10,
+            "end_s": 15
+          },
+          {
+            "key": "pregunta",
+            "label": "Pregunta",
+            "start_s": 15,
+            "end_s": 20
+          }
+        ]
+      }
     },
     {
       "world_id": "w_lastconn01",
