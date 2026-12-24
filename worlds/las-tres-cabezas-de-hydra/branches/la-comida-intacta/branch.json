@@ -1,0 +1,300 @@
+{
+  "name": "La comida intacta",
+  "tags": [
+    "venganza",
+    "esclavitud",
+    "fantasía",
+    "militar",
+    "gouache"
+  ],
+  "status": "developing",
+  "chapter": {
+    "acts": [
+      {
+        "key": "planteamiento",
+        "end_s": 5,
+        "label": "Planteamiento",
+        "shots": [
+          {
+            "id": "s01",
+            "act": "planteamiento",
+            "angle": "low",
+            "place": "Explanada de la mina",
+            "sound": "Crepitar de la antorcha.",
+            "action": "El Carcelero sube los peldaños de piedra de la torre, a la izquierda, con la antorcha en alto, y mira hacia la boca oscura de la galería norte, a la derecha.",
+            "camera": "slow push-in",
+            "caption": "El carcelero vigila a Dryfus, el prisionero encadenado de la mina.",
+            "start_s": 0,
+            "dialogue": [],
+            "shot_size": "wide",
+            "voiceover": "",
+            "characters": [
+              "CARCELERO"
+            ],
+            "duration_s": 5,
+            "image_prompt": "Low-angle wide shot of CARCELERO on worn stone steps of a tower at frame left, torch raised high, orange flame glowing on the three snake heads of his cape, his head turned toward the right. In the lower right background, across the dusty mine esplanade, a black tunnel mouth of the north gallery, cold blue dusk sky above.",
+            "video_prompt": "CARCELERO takes a step up with the torch held high, flame flickering across the snake heads of his cape, gaze fixed on the dark tunnel on the right; slow push-in; torch crackling.",
+            "image_path": "images/s01.jpg"
+          }
+        ],
+        "start_s": 0
+      },
+      {
+        "key": "nudo",
+        "end_s": 15,
+        "label": "Nudo",
+        "shots": [
+          {
+            "id": "s02",
+            "act": "nudo",
+            "angle": "eye_level",
+            "place": "Galería norte de la mina",
+            "sound": "Cuenco rozando la tierra seca.",
+            "action": "El CARCELERO, agachado a la izquierda, apoya en el suelo un cuenco de comida podrida frente a DRYFUS, que lo mira sentado, sin expresión, con la cadena en el tobillo.",
+            "camera": "static",
+            "caption": "La comida que reciben los esclavos lleva días pudriéndose al sol.",
+            "start_s": 5,
+            "dialogue": [
+              {
+                "line": "Cena. Come o no comas, a mí me da igual.",
+                "speaker": "CARCELERO"
+              }
+            ],
+            "shot_size": "medium",
+            "voiceover": "",
+            "characters": [
+              "CARCELERO",
+              "DRYFUS"
+            ],
+            "duration_s": 5,
+            "image_prompt": "In a narrow ochre tunnel propped with split timber, CARCELERO, heavy shaved-head man in dark serpent-embroidered cloak, crouches at left setting a dented bowl of rotten greenish food on the dirt floor. DRYFUS, lean scarred man with claw scar across his eye and iron ankle shackle, sits at right staring, face blank. One oil lamp hangs from a beam above.",
+            "video_prompt": "The jailer's gloved hand lets go of the bowl and stays still. Dryfus keeps a motionless stare. Static camera, oil lamp swaying faintly, dry scrape of clay on earth.",
+            "image_path": "images/s02.jpg"
+          },
+          {
+            "id": "s03",
+            "act": "nudo",
+            "angle": "high",
+            "place": "Galería norte de la mina",
+            "sound": "Rascado seco del clavo en la tierra.",
+            "action": "El cuenco de comida podrida, intacto, queda junto a la pared de tierra, y a su lado, en primer término, los dedos callosos de DRYFUS sostienen el clavo de hierro.",
+            "camera": "slow pan",
+            "caption": "Dryfus no come. Tacha cada día con un clavo hasta llegar a cien.",
+            "start_s": 10,
+            "dialogue": [
+              {
+                "line": "Noventa y tres. Faltan siete.",
+                "speaker": "DRYFUS"
+              }
+            ],
+            "shot_size": "insert",
+            "voiceover": "",
+            "characters": [
+              "DRYFUS"
+            ],
+            "duration_s": 5,
+            "image_prompt": "Top-down close view of a dented bowl of rotten greenish food untouched against an ochre dirt wall covered in scratched tally marks. In the foreground, scarred calloused fingers of DRYFUS pinch a rusty iron nail. Warm yellow light from an oil lamp above casts hard shadows. Dust on the ground.",
+            "video_prompt": "Camera pans slowly from the untouched bowl to the nail held against the wall. The nail scratches one new line. Dry scraping sound.",
+            "image_path": "images/s03.jpg"
+          }
+        ],
+        "start_s": 5
+      },
+      {
+        "key": "desenlace",
+        "end_s": 20,
+        "label": "Desenlace",
+        "shots": [
+          {
+            "id": "s04",
+            "act": "desenlace",
+            "angle": "low",
+            "place": "Explanada de la mina",
+            "sound": "Cadena arrastrándose sobre la grava.",
+            "action": "Dryfus, de rodillas y de espaldas en primer término a la izquierda, alza la cara hacia el carcelero, que en la puerta de la torre baja la antorcha hacia la boca oscura de la galería norte.",
+            "camera": "slow push-in",
+            "caption": "El carcelero ha encontrado algo en la galería norte; Dryfus sabe qué es.",
+            "start_s": 15,
+            "dialogue": [],
+            "shot_size": "wide",
+            "voiceover": "",
+            "characters": [
+              "DRYFUS",
+              "CARCELERO"
+            ],
+            "duration_s": 5,
+            "image_prompt": "Low-angle wide shot of the mine esplanade at dusk. DRYFUS kneels in the lower left foreground, seen from behind, face tilted up, chain trailing on gravel. Upper right, CARCELERO stands in the stone tower doorway, snake-headed cloak, lowering a burning torch toward the dark north gallery opening in the rock wall at far right, orange firelight against cold blue shadow.",
+            "video_prompt": "DRYFUS lifts his face and the chain drags on the gravel; the CARCELERO tilts the torch down toward the dark gallery mouth, flame flickering; slow push-in; chain scraping and torch crackle.",
+            "image_path": "images/s04.jpg"
+          }
+        ],
+        "start_s": 15
+      }
+    ],
+    "logline": "Dryfus, esclavo que cuenta cien rayas en la pared, rechaza la comida del carcelero que lo vigila desde la torre.",
+    "language": "es",
+    "structure": "three_act",
+    "duration_s": 20,
+    "exit_question": "¿Por qué Dryfus rechaza la comida, y qué ha visto el carcelero en la galería norte?",
+    "entry_question": "¿Por qué el carcelero sube a la torre con una antorcha y mira fijamente la galería norte?",
+    "schema_version": "3.0"
+  },
+  "world_id": "w_mvd5d5",
+  "branch_id": "b_yu27q2",
+  "created_at": "2026-12-24T15:45:10.671Z",
+  "created_by": "@germanna",
+  "new_places": [],
+  "branch_slug": "la-comida-intacta",
+  "description": "Cae la tarde en Zaladon y un carcelero vigila la galería norte desde la torre. Dryfus rechaza su comida y sigue contando los días que faltan.",
+  "parent_slug": "las-tres-cabezas-de-hydra",
+  "is_canonical": false,
+  "parent_branch": "canon",
+  "new_characters": [
+    {
+      "role": "support",
+      "label": "CARCELERO",
+      "visual_description": "Heavy broad man, 40-50, shaved head, short black beard, dark cloak embroidered with three serpent heads, ring of iron keys at his belt, thick leather gloves",
+      "reference_image_path": "images/characters/carcelero.jpg",
+      "reference_kind": "sheet"
+    }
+  ],
+  "schema_version": "3.0",
+  "divergence_event": {
+    "description": "Dryfus, esclavo que cuenta cien rayas en la pared, rechaza la comida del carcelero que lo vigila desde la torre.",
+    "timeline_ref": "¿Por qué el carcelero sube a la torre con una antorcha y mira fijamente la galería norte?"
+  },
+  "timeline_position": {
+    "end": {
+      "order": 2,
+      "marker": "20s"
+    },
+    "start": {
+      "order": 1,
+      "marker": "0s"
+    },
+    "diverges_from": "Las tres cabezas de Hydra",
+    "divergence_question": "¿Por qué Dryfus rechaza la comida, y qué ha visto el carcelero en la galería norte?"
+  },
+  "inherited_from_canon": {
+    "tone": "oscuro, frío, metódico",
+    "places_used": [
+      "Explanada de la mina",
+      "Galería norte de la mina"
+    ],
+    "characters_used": [
+      "DRYFUS"
+    ],
+    "visual_treatment": "gouache"
+  },
+  "images": [
+    {
+      "role": "s01",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "El carcelero vigila a Dryfus, el prisionero encadenado de la mina.",
+      "image_path": "images/s01.jpg",
+      "scene_text": "El Carcelero sube los peldaños de piedra de la torre, a la izquierda, con la antorcha en alto, y mira hacia la boca oscura de la galería norte, a la derecha.\n(Crepitar de la antorcha.)",
+      "beat": "planteamiento",
+      "shot": {
+        "act": "planteamiento",
+        "angle": "low",
+        "place": "Explanada de la mina",
+        "sound": "Crepitar de la antorcha.",
+        "camera": "slow push-in",
+        "start_s": 0,
+        "dialogue": [],
+        "shot_size": "wide",
+        "voiceover": "",
+        "characters": [
+          "CARCELERO"
+        ],
+        "duration_s": 5,
+        "video_prompt": "CARCELERO takes a step up with the torch held high, flame flickering across the snake heads of his cape, gaze fixed on the dark tunnel on the right; slow push-in; torch crackling."
+      }
+    },
+    {
+      "role": "s02",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "La comida que reciben los esclavos lleva días pudriéndose al sol.",
+      "image_path": "images/s02.jpg",
+      "scene_text": "El CARCELERO, agachado a la izquierda, apoya en el suelo un cuenco de comida podrida frente a DRYFUS, que lo mira sentado, sin expresión, con la cadena en el tobillo.\nCARCELERO: Cena. Come o no comas, a mí me da igual.\n(Cuenco rozando la tierra seca.)",
+      "beat": "nudo",
+      "shot": {
+        "act": "nudo",
+        "angle": "eye_level",
+        "place": "Galería norte de la mina",
+        "sound": "Cuenco rozando la tierra seca.",
+        "camera": "static",
+        "start_s": 5,
+        "dialogue": [
+          {
+            "line": "Cena. Come o no comas, a mí me da igual.",
+            "speaker": "CARCELERO"
+          }
+        ],
+        "shot_size": "medium",
+        "voiceover": "",
+        "characters": [
+          "CARCELERO",
+          "DRYFUS"
+        ],
+        "duration_s": 5,
+        "video_prompt": "The jailer's gloved hand lets go of the bowl and stays still. Dryfus keeps a motionless stare. Static camera, oil lamp swaying faintly, dry scrape of clay on earth."
+      }
+    },
+    {
+      "role": "s03",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "Dryfus no come. Tacha cada día con un clavo hasta llegar a cien.",
+      "image_path": "images/s03.jpg",
+      "scene_text": "El cuenco de comida podrida, intacto, queda junto a la pared de tierra, y a su lado, en primer término, los dedos callosos de DRYFUS sostienen el clavo de hierro.\nDRYFUS: Noventa y tres. Faltan siete.\n(Rascado seco del clavo en la tierra.)",
+      "beat": "nudo",
+      "shot": {
+        "act": "nudo",
+        "angle": "high",
+        "place": "Galería norte de la mina",
+        "sound": "Rascado seco del clavo en la tierra.",
+        "camera": "slow pan",
+        "start_s": 10,
+        "dialogue": [
+          {
+            "line": "Noventa y tres. Faltan siete.",
+            "speaker": "DRYFUS"
+          }
+        ],
+        "shot_size": "insert",
+        "voiceover": "",
+        "characters": [
+          "DRYFUS"
+        ],
+        "duration_s": 5,
+        "video_prompt": "Camera pans slowly from the untouched bowl to the nail held against the wall. The nail scratches one new line. Dry scraping sound."
+      }
+    },
+    {
+      "role": "s04",
+      "aspect_ratio": "9:16",
+      "narrative_caption": "El carcelero ha encontrado algo en la galería norte; Dryfus sabe qué es.",
+      "image_path": "images/s04.jpg",
+      "scene_text": "Dryfus, de rodillas y de espaldas en primer término a la izquierda, alza la cara hacia el carcelero, que en la puerta de la torre baja la antorcha hacia la boca oscura de la galería norte.\n(Cadena arrastrándose sobre la grava.)",
+      "beat": "desenlace",
+      "shot": {
+        "act": "desenlace",
+        "angle": "low",
+        "place": "Explanada de la mina",
+        "sound": "Cadena arrastrándose sobre la grava.",
+        "camera": "slow push-in",
+        "start_s": 15,
+        "dialogue": [],
+        "shot_size": "wide",
+        "voiceover": "",
+        "characters": [
+          "DRYFUS",
+          "CARCELERO"
+        ],
+        "duration_s": 5,
+        "video_prompt": "DRYFUS lifts his face and the chain drags on the gravel; the CARCELERO tilts the torch down toward the dark gallery mouth, flame flickering; slow push-in; chain scraping and torch crackle."
+      }
+    }
+  ],
+  "cover_image": "worlds/las-tres-cabezas-de-hydra/branches/la-comida-intacta/images/s01.jpg"
+}
